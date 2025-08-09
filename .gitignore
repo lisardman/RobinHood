@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+dist/
+build/
+*.spec
+# Music (generated)
+assets/music/intro.wav
+assets/music/intro.flac
